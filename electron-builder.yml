@@ -1,0 +1,15 @@
+appId: dev.switchboard.app
+productName: Switchboard
+directories:
+  output: dist
+electronDist: node_modules/electron/dist
+files:
+  - out/**
+  - package.json
+asarUnpack:
+  - node_modules/node-pty/**
+mac:
+  target:
+    - dir
+  category: public.app-category.developer-tools
+  identity: null
